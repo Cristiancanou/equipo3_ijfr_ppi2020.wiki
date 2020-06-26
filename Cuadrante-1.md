@@ -12,3 +12,4 @@
 ![](https://github.com/Cristiancanou/equipo3_ijfr_ppi2020/blob/master/interesados_5.PNG)
 ## 4. Hacer tablero de visión del producto
 ![](https://github.com/Cristiancanou/equipo3_ijfr_ppi2020/blob/master/visi%C3%B3n%20del%20producto.PNG)
+## 5. Realizar validación con al menos 5 usuarios
