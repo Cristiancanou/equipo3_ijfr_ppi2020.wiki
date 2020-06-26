@@ -17,3 +17,4 @@
 ![](https://github.com/Cristiancanou/equipo3_ijfr_ppi2020/blob/master/validacion_2.PNG)
 ## 6. Se completo la mision de orinar jasizas
 esto es texto
+![](https://github.com/Cristiancanou/equipo3_ijfr_ppi2020/blob/master/Captu.PNG)
