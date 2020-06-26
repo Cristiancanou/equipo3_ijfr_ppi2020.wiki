@@ -15,4 +15,4 @@
 ## 5. Realizar validación con al menos 5 usuarios
 ![](https://github.com/Cristiancanou/equipo3_ijfr_ppi2020/blob/master/validacion_1.PNG)
 ![](https://github.com/Cristiancanou/equipo3_ijfr_ppi2020/blob/master/validacion_2.PNG)
-## 6. Se completo la mision de orinar
+## 6. Se completo la mision de orinar jasizas
