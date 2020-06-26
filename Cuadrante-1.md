@@ -5,5 +5,5 @@
 ## 2. Declarar la situación del problema
 **El problema es** la forma en la que se maneja la alfabetización no es la mejor, llegando a ser demasiado lenta. **Es causado porque** la alfabetización de los estudiantes es manejada físicamente, esto se debe a que el proceso por el cual se evidencia las horas cumplidas de un estudiante, es por medio de una hoja tipo formulario física; **Tiene el efecto de** ocasionar filas para poder registrarse en un sistema físico,  el encargado de supervisar el trabajo tiene que firmar en un campo de dicha hoja para tener evidencia, el estudiante tiene que buscar al encargado para firmar la hoja, el estudiante no puede perder esa hoja o hacerla perder de lo contrario no hay evidencia de las horas completadas, llegando a ser un proceso incomodo tanto para el estudiante como para el encargado.
 ## 3. Identificar y describir interesados
-![](https://github.com/Cristiancanou/equipo3_ijfr_ppi2020/blob/master/interesados_1.PNG)
+![](https://github.com/Cristiancanou/equipo3_ijfr_ppi2020/blob/master/interes.PNG)
 ![](https://github.com/Cristiancanou/equipo3_ijfr_ppi2020/blob/master/interesados_2.PNG)
