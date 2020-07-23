@@ -4,6 +4,7 @@
 -->
 ![Img_1](https://github.com/Cristiancanou/equipo3_ijfr_ppi2020/blob/master/Cuadrante_2_img_1.PNG)
 ![Img_2](https://github.com/Cristiancanou/equipo3_ijfr_ppi2020/blob/master/Cuadrante_2_img_2.PNG)
+![Img_3](https://github.com/Cristiancanou/equipo3_ijfr_ppi2020/blob/master/Cuadrante_2_img_3.PNG)
 
 
 # Mapa de historia de usuarios
