@@ -9,3 +9,7 @@
 # Mapa de historia de usuarios
 
 ![](https://github.com/Cristiancanou/equipo3_ijfr_ppi2020/blob/master/mapa.PNG)
+
+# Prototipo de baja fidelidad
+
+[Prototipo de baja fidelidad](https://marvelapp.com/prototype/eid005e)
