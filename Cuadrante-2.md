@@ -13,3 +13,7 @@
 # Prototipo de baja fidelidad
 
 [Prototipo de baja fidelidad](https://marvelapp.com/prototype/eid005e)
+
+# Validaciones
+![](https://github.com/Cristiancanou/equipo3_ijfr_ppi2020/blob/master/validacion1.PNG)
+![](https://github.com/Cristiancanou/equipo3_ijfr_ppi2020/blob/master/validacion2.jpeg)
