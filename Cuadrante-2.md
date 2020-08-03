@@ -10,9 +10,9 @@
 
 ![](https://github.com/Cristiancanou/equipo3_ijfr_ppi2020/blob/master/mapa.PNG)
 
-# Prototipo de baja fidelidad
+# Prototipo de alta fidelidad
 
-[Prototipo de baja fidelidad](https://marvelapp.com/prototype/eid005e)
+[Prototipo de alta fidelidad](https://marvelapp.com/prototype/ej5dbja)
 
 # Validaciones
 ![](https://github.com/Cristiancanou/equipo3_ijfr_ppi2020/blob/master/validacion1.PNG)
