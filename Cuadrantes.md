@@ -29,7 +29,7 @@
 
 # Prototipo de alta fidelidad
 
-[Prototipo de alta fidelidad](https://marvelapp.com/prototype/ej5dbja)
+[Prototipo de alta fidelidad](https://marvelapp.com/prototype/b4gf263)
 
 # Validaciones
 ![](https://github.com/Cristiancanou/equipo3_ijfr_ppi2020/blob/master/validacion_1_cuadrante2.jpeg)
