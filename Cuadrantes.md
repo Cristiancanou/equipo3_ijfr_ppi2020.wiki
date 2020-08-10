@@ -25,7 +25,7 @@
 
 # Mapa de historia de usuarios
 
-![](https://github.com/Cristiancanou/equipo3_ijfr_ppi2020/blob/master/mapa.PNG)
+![](https://github.com/Cristiancanou/equipo3_ijfr_ppi2020/blob/master/Mapa%20Historia%20Ususarios.PNG)
 
 # Prototipo de alta fidelidad
 
