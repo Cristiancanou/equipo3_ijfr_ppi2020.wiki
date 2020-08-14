@@ -34,7 +34,7 @@
 # Hacer flujo de tareas por funcionalidades
 
 ![Hacer flujo de tareas por funcionalidades](https://github.com/Cristiancanou/equipo3_ijfr_ppi2020/blob/master/WhatsApp%20Image%202020-08-10%20at%208.04.53%20AM.jpeg)
-
+# Hacer cuadro de objetos aplicando metodología OOUX
 
 # Validaciones
 ![](https://github.com/Cristiancanou/equipo3_ijfr_ppi2020/blob/master/validacion_1_cuadrante2.jpeg)
